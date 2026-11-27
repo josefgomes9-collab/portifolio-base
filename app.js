@@ -72,11 +72,11 @@ const portfolio = {
       titulo: "Cursos e certificações",
       tipo: "linha",
       itens: [
-        { titulo: "Redes de Computadores (CCNA Básico)", subtitulo: "Cisco Networking", periodo: "Concluído" },
-        { titulo: "Cibersegurança Pentest", subtitulo: "Solyd", periodo: "Concluído" },
-        { titulo: "Cibersegurança", subtitulo: "DIO", periodo: "Concluído" },
-        { titulo: "Desenvolvimento Python", subtitulo: "Curso em Vídeo", periodo: "Concluído" },
-        { titulo: "SQL Workbench", subtitulo: "SENAI", periodo: "Concluído" }
+        { titulo: "Redes de Computadores (CCNA Básico)", subtitulo: "  Cisco Networking", periodo: "Concluído" },
+        { titulo: "Cibersegurança Pentest", subtitulo: "  Solyd", periodo: "Concluído" },
+        { titulo: "Cibersegurança", subtitulo: "  DIO", periodo: "Concluído" },
+        { titulo: "Desenvolvimento Python", subtitulo: "  Curso em Vídeo", periodo: "Concluído" },
+        { titulo: "SQL Workbench", subtitulo: "  SENAI", periodo: "Concluído" }
       ]
     },
     {
