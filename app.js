@@ -9,7 +9,7 @@ const portfolio = {
     nome: "José Fabiano Santos Gomes",
     cargo: "Desenvolvimento de Software | Redes | Cibersegurança",
     resumo: "Estudante do SENAI com prática em laboratórios Cisco, servidores, desenvolvimento web e testes de segurança. Aprendo rápido e gosto de entender como os sistemas funcionam por dentro.",
-    disponivel: "Buscando estágio ou jovem aprendiz em Aracaju, SE",
+    disponivel: "Buscando estágio ou CLT em Aracaju, SE",
     foto: "", // ex.: "./assets/foto.jpg"
     links: [
       { rotulo: "GitHub", url: "https://github.com/josefabiano22" },
