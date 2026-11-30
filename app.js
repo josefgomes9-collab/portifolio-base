@@ -12,7 +12,7 @@ const portfolio = {
     disponivel: "Buscando estágio ou CLT em Aracaju, SE",
     foto: "", // ex.: "./assets/foto.jpg"
     links: [
-      { rotulo: "GitHub", url: "https://github.com/josefabiano22" },
+      { rotulo: "GitHub", url: "https://github.com/josefgomes9-collab" },
       { rotulo: "LinkedIn", url: "https://linkedin.com/in/josefabiano-dev" }
     ]
   },
@@ -54,7 +54,7 @@ const portfolio = {
           titulo: "Desenvolvimento de Software",
           descricao: "Criação de websites e bancos de dados, com projetos de front-end e back-end.",
           tags: ["Front-end", "Back-end", "SQL"],
-          link: "https://github.com/josefabiano22"
+          link: "https://github.com/josefgomes9-collab"
         }
       ]
     },
@@ -86,7 +86,7 @@ const portfolio = {
       conteudo: "Estou buscando minha primeira oportunidade como estagiário ou jovem aprendiz. Se a sua equipe tem uma vaga, vou adorar conversar.",
       links: [
         { rotulo: "LinkedIn", url: "https://linkedin.com/in/josefabiano-dev" },
-        { rotulo: "GitHub", url: "https://github.com/josefabiano22" }
+        { rotulo: "GitHub", url: "https://github.com/josefgomes9-collab" }
       ]
     }
   ]
